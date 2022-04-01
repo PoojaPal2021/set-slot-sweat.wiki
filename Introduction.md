@@ -14,4 +14,7 @@ The set-shred-slot allows gym members to book/cancel their workout session at a 
 * Administrative staff at the gym
 * Website developers 
 
+## 1.4 Support
+The web application is developed by a student at the University of Washington Bothell. For any issues or technical support reach out to poojapal@uw.edu
+
 
