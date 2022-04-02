@@ -1,6 +1,6 @@
 ## 2.1 Deliverables
 
-The set-shred-slot application delivers the following primary features.
+The set-slot-sweat application delivers the following primary features.
 * Registering/signing-up the new users to the Gym remotely who then become the members of the Gym.
 * Sign-in feature for gym members.
 * Enables the existing members to view available workout sessions (Cardio, HIIT, Yoga, Lift, TotalBody), trainer information and time schedules.
