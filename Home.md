@@ -1,1 +1,1 @@
-Welcome to the set-shred-slot wiki!
+Welcome to the set-slot-sweat wiki!
