@@ -26,11 +26,12 @@ The set-slot-sweat application delivers the following primary features.
 
 ## 2.4 Timeline
 
-* week 1: Design document preparation and infrastructure setup 
-* week 2 and week 3: Backend components development and Unit testing
-* week 4 and week 5: Front end UI screen design and Unit testing
-* week 6: Connecting components and end to end testing [more on components in component page]
-* week 7: May 25 project presentation 
+* April 17 to 24: Development of back end services and front end UI
+* April 25 to May 1: Unit testing for the features and component integration
+* May 2 May 8: Connecting components and end to end testing[Manual] 
+* May 9 May 15: Integration tests and documentation and wrap up stuffs 
+* May 16 to 22: Prepare scripts required to set up the project environment
+* May 25: project presentation 
 
 
 
